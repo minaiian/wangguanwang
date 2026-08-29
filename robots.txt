@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://minaiian.github.io/wangguanwang/sitemap.xml
